@@ -11,7 +11,8 @@ const supabase = createClient(
 
 // 1. Leer el manual y partirlo en chunks, igual que chunker.mjs
 const manual = readFileSync("manual.txt", "utf-8");
-const bloques = manual.split(/^## /m).filter((b) => b.trim() !== "");
+// .slice(1) descarta lo anterior al primer "## " (el título del documento)
+const bloques = manual.split(/^## /m).slice(1).filter((b) => b.trim() !== "");
 
 const chunks = bloques.map((bloque) => {
   const lineas = bloque.trim().split("\n");
