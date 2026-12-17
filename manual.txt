@@ -1,0 +1,20 @@
+﻿# Manual de ejemplo (INVENTADO)
+
+## Objeción de tiempo
+Etiquetas: objecion=tiempo; etapa=contacto
+Cuando el cliente dice que no tiene tiempo, no intentes explicar todo. Reconoce que su tiempo vale y propón un paso corto, por ejemplo una llamada de diez minutos con los números concretos.
+Cierra siempre con una hora exacta para recontactar.
+
+## Objeción de dinero
+Etiquetas: objecion=dinero; etapa=negociacion
+Cuando el cliente dice que no tiene dinero, primero pregunta qué monto le resultaría cómodo. Muestra el beneficio en términos de lo que recupera, no de lo que paga.
+Nunca presiones con descuentos inmediatos.
+
+## Objeción de desconfianza
+Etiquetas: objecion=desconfianza; etapa=contacto
+Cuando el cliente se muestra desconfiado, no prometas resultados. Comparte información verificable y deja que haga preguntas.
+La confianza se construye con transparencia y paciencia.
+
+## Cliente que se va a la competencia
+Etiquetas: objecion=competencia; etapa=cierre
+Cuando el cliente menciona a la competencia, pregunta qué le atrae de esa opción antes de defender la tuya. Compara en lo que importa para él.
