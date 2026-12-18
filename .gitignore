@@ -1,0 +1,7 @@
+# Libros con derechos de autor: nunca entran al repo (es público)
+libros/
+
+# Dependencias y claves
+node_modules/
+.env
+.env.*
