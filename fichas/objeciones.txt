@@ -117,3 +117,18 @@ Si la venta es corta: Comparen en el momento el plazo, el retiro y qué dice cad
 Si la venta es larga: Pregúntale cuándo piensa decidir y agenda una revisión antes de ese día, para que llegue con las dos opciones claras.
 Qué evitar: Prometer una ganancia o una seguridad que no esté en el contrato, ofrecer igualar la tasa por tu cuenta, hablar mal de la otra opción o insinuar que es riesgosa.
 Preguntas del analista: "El cliente me dice que en una caja le dan una tasa más alta, ¿qué hago?" / "Me pide que le iguale lo que le ofrecen en otro lado, ¿qué le respondo?" / "¿Cómo ayudo al cliente a comparar dos ofertas de ahorro sin hablar mal de la otra?"
+
+## Tiempo por la duración del plazo: "Un año es mucho tiempo"
+Etiquetas: etapa=desarrollo; objecion=tiempo; duracion=ambas; fuente=blount; prioridad=2
+Cómo lo dice el cliente: "Un año es mucho tiempo" / "¿Y si necesito mi plata antes?" / "No quiero tener mi dinero amarrado" / "¿Y si se me presenta una emergencia?"
+Qué puede esconder: Puede que tema quedarse sin dinero ante una emergencia, que todavía no tenga claro para qué ahorra o que desconfíe de dejarlo tanto tiempo. Son hipótesis hasta que preguntes.
+Táctica: Ajustar el plazo a su meta
+1. Ponte de su lado diciéndole "Tiene razón, es bastante tiempo y es normal pensarlo dos veces" para que no sienta presión.
+2. Aclara qué le preocupa preguntándole "¿Le pesa esperar tanto o que pueda necesitar ese dinero antes?" para saber si es la espera, una emergencia o la confianza.
+3. Vuelve a su meta preguntándole "¿Para qué está juntando ese dinero y para cuándo lo necesitaría?" para que el plazo salga de su respuesta y no de tu oferta.
+4. Responde con los datos reales diciéndole "Tenemos [plazos disponibles] y, si tuviera que sacarlo antes, esto es lo que pasa: [condiciones de retiro antes del plazo]" para que decida sabiendo qué pierde y qué no.
+Por qué funciona: Al darle la razón y preguntar antes de responder aparece la duda de verdad, que muchas veces no es el plazo sino una emergencia que teme o una meta poco clara. Como cada quien decide por sus razones, un plazo que sale de su meta le hace más sentido que uno que propones tú.
+Si la venta es corta: Si el plazo le sigue pesando, muéstrale el más corto de [plazos disponibles] o empezar con una parte de su dinero, y pregúntale si así le sirve.
+Si la venta es larga: Anota para cuándo necesita el dinero y cuánto quiere tener siempre a la mano, y lleva a la siguiente conversación cómo quedaría en cada plazo.
+Qué evitar: Empujarlo al plazo más largo para que gane más, prometer que podrá retirar su dinero sin condiciones o pedirle dinero que podría necesitar en una emergencia.
+Preguntas del analista: "¿Qué le respondo a un cliente que teme necesitar su plata antes de que termine el plazo?" / "¿Cómo ayudo al cliente a elegir el plazo que le conviene?" / "¿Le puedo decir que si tiene una emergencia saca su dinero cuando quiera?"
